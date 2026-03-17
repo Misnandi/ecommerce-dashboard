@@ -1,16 +1,7 @@
-<<<<<<< HEAD
 streamlit
 pandas
 numpy
 matplotlib
 seaborn
 plotly
-=======
-streamlit
-pandas
-numpy
-matplotlib
-seaborn
-plotly
->>>>>>> f6d083291171849cd05d380fd75f2af093924af7
 gdown
